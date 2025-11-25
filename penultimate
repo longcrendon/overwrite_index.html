@@ -1,0 +1,104 @@
+html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Reference Directory – South Coast KZN</title>
+<style>
+  body{margin:0;background:#f0f0f0;font-family:Arial,sans-serif}
+  .page{width:988px;height:1160px;margin:30px auto;background:white;position:relative;box-shadow:0 0 20px rgba(0,0,0,0.2)}
+  .header{height:128px;position:relative}
+  .social{position:absolute;left:7px;top:5px;width:974px;height:13px;background:#e0e0e0;padding-left:8px;font-size:9px;line-height:13px}
+  .edition{position:absolute;left:7px;top:20px;width:85px;height:34px;border:5px solid #88ccff;text-align:center;padding-top:4px;font:900 9px "Trebuchet MS",sans-serif;line-height:1.3}
+  .pagebox{position:absolute;left:7px;top:74px;width:51px;height:32px;border:5px solid #d00000;text-align:center;padding-top:6px;font:900 9px "Trebuchet MS",sans-serif;line-height:1.2}
+  .topbanner{position:absolute;left:105px;top:22px;width:643px;height:50px;background:#ffffcc;border:2px dashed #006400;text-align:center;line-height:46px;font-size:19px;font-weight:bold;color:#006400}
+  .motivational{position:absolute;left:105px;top:74px;width:643px;height:20px;background:#228B22;color:white;text-align:center;line-height:20px;font-style:italic;font-size:13px}
+  .brand{position:absolute;left:105px;top:96px;width:643px;height:30px;border:5px solid #006400;background:white;text-align:center;line-height:30px;font-size:22px;box-sizing:border-box}
+  .brand span{font-family:"Comic Sans MS";font-size:16px;font-weight:bold}
+  .lfs{position:absolute;top:0;right:0;width:234px;height:128px;background:white;border-left:5px solid #006400;padding:6px;box-sizing:border-box}
+  .level{position:absolute;left:50%;top:100px;transform:translateX(-50%);font:9px Arial;color:#006400;font-weight:bold;white-space:nowrap}
+  .btns{position:absolute;top:4px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+  .btn{width:75px;height:27px;background:#006400;color:white;text-align:center;line-height:27px;border-radius:4px;font-size:10px;cursor:pointer}
+  .alpha{position:absolute;left:50%;top:100px;transform:translateX(-50%);width:69px;height:36px;background:white;font:26px "Franklin Gothic Medium",sans-serif;text-align:center;line-height:36px}
+  .license{position:absolute;right:8px;bottom:8px;font:8px Arial;text-align:right;line-height:1.2}
+  .logo-space{position:absolute;left:50%;top:38px;transform:translateX(-50%);width:145px;height:112px;background:#f8f8f8;border:2px dashed #006400;text-align:center;line-height:112px;font-size:10px;color:#666}
+  .green-frame{position:absolute;left:7px;top:133px;width:784px;height:1027px;border:5px solid #006400;box-sizing:border-box}
+  .listings-area{position:absolute;left:13px;top:141px;width:772px;height:1009px;border:9px solid black;background:white;box-sizing:border-box;overflow:hidden}
+  .listing{width:752px;height:39px;margin:5px auto 0;display:flex;align-items:center;border-bottom:1px solid #ccc}
+  .subcat{width:150px;padding-left:8px;font:12px Arial;font-weight:bold;color:#00f;flex-shrink:0}
+  .loc{width:100px;text-align:center;font:900 10px Arial;line-height:1.2}
+  .company-block{width:300px;text-align:right;padding-right:12px}
+  .company{font:13px Arial;font-weight:bold;display:block;text-align:right}
+  .slogan{font:10px Arial;color:#555;display:block;text-align:right;margin-top:2px}
+  .contact-block{width:200px;text-align:center}
+  .instr{font:9px Rockwell;margin-bottom:2px}
+  .numbers{font:16px Arial;font-weight:bold}
+  .bottom-banner{width:750px;height:39px;margin:12px auto 0;background:#f8fff8;border:2px dashed #006400;text-align:center;line-height:39px;font-weight:bold;font-size:14px;color:#006400}
+  .adcol{position:absolute;right:7px;top:133px;width:177px;height:1027px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:12px;padding-top:10px 0}
+  .ad{background:#f9f9f9;border:5px solid #006400;text-align:center;font-size:12px;color:#333}
+  .ad1{width:160px;height:364px}
+  .ad2{width:160px;height:316px}
+  .ad3{width:160px;height:320px}
+  .copy{position:absolute;bottom:8px;left:0;width:100%;text-align:center;font:9px Arial;color:#000}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="header">
+    <div class="social">Facebook • WhatsApp • Instagram • southcoast@quickreference.co.za</div>
+    <div class="edition">Edition 47 of 52<br><strong>28 November 2025</strong></div>
+    <div class="pagebox">page<br><strong>1 of 28</strong></div>
+    <div class="topbanner">YOUR BUSINESS COULD SHINE HERE – Contact the Licensee today!</div>
+    <div class="motivational">Local businesses, local heroes – supporting our community one call at a time</div>
+    <div class="brand"><span>South Coast</span> - Quick Reference © - <span>Community Directory</span></div>
+
+    <div class="lfs">
+      <div class="level">LEVEL 3</div>
+      <div class="btns">
+        <div class="btn">Register</div>
+        <div class="btn">Search</div>
+      </div>
+      <div class="alpha">A–C</div>
+      <div class="license">CML202511A<br>southcoast@quickreference.co.za</div>
+      <div class="logo-space">Licensee<br>Logo<br>145 × 112 px</div>
+    </div>
+  </div>
+
+  <div class="green-frame"></div>
+
+  <div class="listings-area">
+    <div class="listing">
+      <div class="subcat">Accountant</div>
+      <div class="loc">P.Shepstone<br>2 P. Edward</div>
+      <div class="company-block">
+        <span class="company">Johan le Roux Accountants</span>
+        <span class="slogan">We help the numbers balance</span>
+      </div>
+      <div class="contact-block">
+        <div class="instr" style="color:#3498db">CALL</div>
+        <div class="numbers">039 123 4567</div>
+        <div class="instr" style="color:#2ecc71">WHATSAPP</div>
+        <div class="numbers">081 300 7267</div>
+      </div>
+    </div>
+
+    <div class="bottom-banner">
+      This space is waiting for YOU! Contact the Licensee – FREE listing!
+    </div>
+  </div>
+
+  <div class="adcol">
+    <div class="ad ad1">AD 160 × 364</div>
+    <div class="ad ad2">AD 160 × 316</div>
+    <div class="ad ad3">AD 160 × 320</div>
+  </div>
+
+  <div class="copy">Copyright © 2025 Crendon Marketing – All rights reserved</div>
+</div>
+
+</body>
+</html>
+
